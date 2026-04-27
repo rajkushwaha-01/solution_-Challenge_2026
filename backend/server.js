@@ -136,7 +136,7 @@ mongoose.connect(MONGO_URI)
     server.listen(PORT, () => {
       console.log(`Server running on http://localhost:${PORT}`);
       startSimulation();
-    });
+    }); 
   })
   .catch(err => {
     console.error('MongoDB connection error:', err.message);

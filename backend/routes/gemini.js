@@ -80,9 +80,9 @@ JSON format: {"situationSummary":"...","immediateActions":["...","...","..."],"s
   } catch (err) {
     console.log('Gemini failed, using fallback:', err.message)
     res.json({ success: true, insight: getZoneFallback(zone), source: 'fallback' })
-  }
+  } 
 })
-
+ 
 router.post('/situation-report', async (req, res) => {
   const { zones, volunteers, assignments } = req.body
   try {

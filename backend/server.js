@@ -23,7 +23,8 @@ app.use(cors({
     'http://localhost:3000',
     'http://localhost:5173',
     'https://disaster-relief-2026.web.app',
-    'https://disaster-relief-2026.firebaseapp.com'
+    'https://disaster-relief-2026.firebaseapp.com',
+    'https://disaster-relief-2026-59885.web.app'
   ],
   credentials: true,
   methods: ['GET','POST','PUT','PATCH','DELETE','OPTIONS'],

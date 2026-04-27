@@ -25,7 +25,7 @@ export default function SituationReport({ zones = [], volunteers = [], assignmen
     setReport(null)
 
     try {
-      const res = await axios.post('https://disaster-relief-backend-kn9t.onrender.com/api/gemini/situation-report', {
+      const res = await axios.post('https://solution-challenge-2026.onrender.com/api/gemini/situation-report', {
         zones, volunteers, assignments, stats
       })
 

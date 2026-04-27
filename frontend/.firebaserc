@@ -1,5 +1,7 @@
 {
   "projects": {
-    "default": "disaster-relief-2026"
-  }
+    "default": "disaster-relief-2026-59885"
+  },
+  "targets": {},
+  "etags": {}
 }
